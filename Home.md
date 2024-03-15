@@ -3,7 +3,7 @@
 
 ## Reference
 
-- [Supabase](https://supabase.com/docs)
+- [Supabase Docs](https://supabase.com/docs)
 
 ## Misc
 
