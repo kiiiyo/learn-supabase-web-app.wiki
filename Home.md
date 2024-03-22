@@ -9,6 +9,8 @@
 
 ## Note
 
+- [Supabaseのデータベースを使うときに役立つ情報](https://qiita.com/kabochapo/items/26b1bb753116a6904664)
+
 ## Tips
 
 
