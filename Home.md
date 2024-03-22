@@ -22,6 +22,12 @@
 - [ブラウザ上でTypeScriptでツールを作成・実行できるサービス「Moyuk」を支える技術](https://zenn.dev/kohii/articles/6481587ffbfa4d)
 
 
+## Supabase
+
+### Auth
+
+- [Supabase Auth スキーマ と そのテーブルの詳細](https://note.com/libproc/n/nc321a8c0f739)
+
 ### Prisma
 - [Prismaでページネーションを実装する（Client extensionsも使ってみる）](https://zenn.dev/gibjapan/articles/815c0a6783d5ff)
 
