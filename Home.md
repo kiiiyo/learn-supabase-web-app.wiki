@@ -5,21 +5,8 @@
 
 - [Supabase Docs](https://supabase.com/docs)
 
-## Misc
 
 
-### Repository
-
-- https://github.com/TodoONada/nextjs-supabase-auth
-
-## Note
-
-- [Supabaseのデータベースを使うときに役立つ情報](https://qiita.com/kabochapo/items/26b1bb753116a6904664)
-
-## Tips
-
-- [Next.jsでsupabaseとprismaを使ってログイン機能作ってみた](https://qiita.com/Naoya_pro/items/a2eb6bd5b076a5ae06df)
-- [ブラウザ上でTypeScriptでツールを作成・実行できるサービス「Moyuk」を支える技術](https://zenn.dev/kohii/articles/6481587ffbfa4d)
 
 
 ## Supabase
@@ -28,8 +15,24 @@
 
 - [Supabase Auth スキーマ と そのテーブルの詳細](https://note.com/libproc/n/nc321a8c0f739)
 
-### Prisma
+### Note
+
+- [Supabaseのデータベースを使うときに役立つ情報](https://qiita.com/kabochapo/items/26b1bb753116a6904664)
+
+### Tips
+
+- [Next.jsでsupabaseとprismaを使ってログイン機能作ってみた](https://qiita.com/Naoya_pro/items/a2eb6bd5b076a5ae06df)
+- [ブラウザ上でTypeScriptでツールを作成・実行できるサービス「Moyuk」を支える技術](https://zenn.dev/kohii/articles/6481587ffbfa4d)
+
+### Repository
+
+- https://github.com/TodoONada/nextjs-supabase-auth
+
+## Prisma
 - [Prismaでページネーションを実装する（Client extensionsも使ってみる）](https://zenn.dev/gibjapan/articles/815c0a6783d5ff)
+
+
+## Misc
 
 ### Youtube Sample
 
