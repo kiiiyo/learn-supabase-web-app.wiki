@@ -24,6 +24,8 @@
 - [Next.jsでsupabaseとprismaを使ってログイン機能作ってみた](https://qiita.com/Naoya_pro/items/a2eb6bd5b076a5ae06df)
 - [ブラウザ上でTypeScriptでツールを作成・実行できるサービス「Moyuk」を支える技術](https://zenn.dev/kohii/articles/6481587ffbfa4d)
 - [Next.js 14とSupabaseで陸上100m選手の練習場検索サービス「スプトレ」を作った話](https://note.com/libproc/n/nc321a8c0f739)
+- [Supabase CLIを使ってデータベースを操作する](https://ritaiz.com/articles/how-to-use-supabase-cli)
+- [Supabase CLIコマンド一覧](https://note.com/libproc/n/n232eaded8ca6)
 
 ### Repository
 
