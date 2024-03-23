@@ -1,7 +1,7 @@
 # Overview
 
 
-## Reference
+## Official Documents
 
 - [Supabase Docs](https://supabase.com/docs)
 
