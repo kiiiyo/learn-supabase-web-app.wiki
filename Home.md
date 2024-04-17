@@ -1,7 +1,7 @@
 # Learn Supabase Web App Handbook
 
 
-## Pages Link
+## Document Links
 
 | Page Name | Description |
 | --- | --- |
