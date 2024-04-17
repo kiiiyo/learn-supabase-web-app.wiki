@@ -6,5 +6,6 @@
 | Page Name | Description |
 | --- | --- |
 | [Reference](https://github.com/kiiiyo/learn-supabase-web-app/wiki/Reference) | ー |
-| ドメインモデル | ー |
+| Domain Models | ー |
+| Page Components | ー |
 
