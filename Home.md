@@ -7,5 +7,5 @@
 | --- | --- |
 | [Reference](https://github.com/kiiiyo/learn-supabase-web-app/wiki/Reference) | ー |
 | Domain Models | ー |
-| Pages | ー |
+| Application Pages | ー |
 
