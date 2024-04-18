@@ -24,6 +24,10 @@
 - [Supabase CLIコマンド一覧](https://note.com/libproc/n/n232eaded8ca6)
 - [Supabase導入手順＆セキュリティー面含む各種設定](https://qiita.com/ryuta_yoshida/items/c57547b1a0d57427c858)
 
+#### RLS
+
+- [Row Level SecurityでDB操作をセキュアにする](https://zenn.dev/heyhey1028/books/flutter-supa-gpt/viewer/row_level_security)
+
 ### Repository
 
 - https://github.com/TodoONada/nextjs-supabase-auth
