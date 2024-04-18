@@ -23,6 +23,7 @@
 - [Supabase CLIを使ってデータベースを操作する](https://ritaiz.com/articles/how-to-use-supabase-cli)
 - [Supabase CLIコマンド一覧](https://note.com/libproc/n/n232eaded8ca6)
 - [Supabase導入手順＆セキュリティー面含む各種設定](https://qiita.com/ryuta_yoshida/items/c57547b1a0d57427c858)
+- [【Supabase入門】認証・DB・リアルタイムリスナーを使ってチャットアプリを作ろう](https://zenn.dev/chot/articles/ddd2844ad3ae61)
 
 #### RLS
 
@@ -78,6 +79,7 @@
 - [SupabaseのER図を自動作成する](https://zenn.dev/takumikunn15/articles/cfd2ed144a9093)
 - [supabase × Next × GraphQLを使ってサクッと個人サービスをリリースする](https://zenn.dev/hand12/articles/cda94bd738fb0c#%E6%9C%80%E5%BE%8C%E3%81%AB)
 - [[サンプルアプリ ハンズオン ] Next.js+Supabaseで簡単な認証とDB操作アプリを作る](https://qiita.com/hayaharu3220/items/902faf27a941807d888b)
+- [Next.js + Supabase でログイン周りの機能を実装する](https://qiita.com/masakiwakabayashi/items/716577dbfebf83665378)
 
 
 
