@@ -28,6 +28,7 @@
 
 - [Row Level SecurityでDB操作をセキュアにする](https://zenn.dev/heyhey1028/books/flutter-supa-gpt/viewer/row_level_security)
 - [SolidJS で Supabase の Row Level Security を試してみた](https://speakerdeck.com/hmatsu47/solidjs-de-supabase-false-row-level-security-woshi-sitemita)
+- [SolidJS で Supabase の Row Level Security を試してみた](https://qiita.com/hmatsu47/items/b6ba2d2994e1632c13ea)
 
 ### Repository
 
