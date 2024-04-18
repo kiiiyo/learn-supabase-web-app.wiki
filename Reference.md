@@ -77,7 +77,7 @@
 - [supabase-jsでAuthのセッションがすぐに切れる問題の対処](https://zenn.dev/k_kind/articles/supabase-auth-session)
 - [SupabaseのER図を自動作成する](https://zenn.dev/takumikunn15/articles/cfd2ed144a9093)
 - [supabase × Next × GraphQLを使ってサクッと個人サービスをリリースする](https://zenn.dev/hand12/articles/cda94bd738fb0c#%E6%9C%80%E5%BE%8C%E3%81%AB)
-
+- [[サンプルアプリ ハンズオン ] Next.js+Supabaseで簡単な認証とDB操作アプリを作る](https://qiita.com/hayaharu3220/items/902faf27a941807d888b)
 
 
 
