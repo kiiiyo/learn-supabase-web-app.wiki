@@ -22,6 +22,7 @@
 - [Next.js 14とSupabaseで陸上100m選手の練習場検索サービス「スプトレ」を作った話](https://note.com/libproc/n/nc321a8c0f739)
 - [Supabase CLIを使ってデータベースを操作する](https://ritaiz.com/articles/how-to-use-supabase-cli)
 - [Supabase CLIコマンド一覧](https://note.com/libproc/n/n232eaded8ca6)
+- [Supabase導入手順＆セキュリティー面含む各種設定](https://qiita.com/ryuta_yoshida/items/c57547b1a0d57427c858)
 
 ### Repository
 
